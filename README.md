@@ -14,7 +14,7 @@
 </p>
 
 
-<p align="center"> Olá! Meu nome é Ryan. Sou estudante de Licenciatura em Computação no IFPE, com meu foco em desenvolvimento </p>
+<p align="center"> Olá! Meu nome é Ryan. Sou estudante de Analise e Desenvolvimento de Sistemas e Licenciatura em Computação, com meu foco em desenvolvimento </p>
 <p align="center">  Gosto de programar, mexer com Linux, quebrar as coisas e descobrir como elas funcionam. </p>
 
 ## Meus gostos:
